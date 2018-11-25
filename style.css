@@ -31,6 +31,11 @@
   };
 }
 
+.link-icekingdom {
+  text-decoration: none;
+  border-bottom: dashed 1px #337abe;
+}
+
 .pulse {
   animation-name: pulse;
   animation-duration: 15s;
@@ -59,8 +64,12 @@
   font-size: 25vw;
 }
 
-.display-4 {
+.display-3 {
   font-size: 5vw;
+}
+
+.display-4 {
+  font-size: 4.75vw;
 }
 
 .emph {
@@ -93,12 +102,20 @@
 
 .wrapper-text {
   position: absolute;
-  bottom: 15vh;
+  bottom: 17vh;
   left: 7vw;
 }
 
 .my-0 {
   margin-top: 0;
+  margin-bottom: 0;
+}
+
+.mt-0 {
+  margin-top: 0;
+}
+
+.mb-0 {
   margin-bottom: 0;
 }
 
@@ -138,6 +155,14 @@
   background-image: url('img/bg_snowflakes.png');
   background-size: cover;
   background-repeat: no-repeat;
+}
+
+.ipglogo {
+  position: absolute;
+  right: 7vw;
+  bottom: 7vw;
+  width: 75vw;
+  height: auto;
 }
 
 .bigflake {
@@ -233,9 +258,17 @@
     font-size: 14vw;
   }
   
+  .display-3 {
+    font-size: 3vw;
+  }
+
   .display-4 {
     font-size: 2.75vw;
-  }  
+  }
+
+  .ipglogo {
+    width: 33vw;
+  }
 }
 
 @media (min-width:768px)
@@ -244,16 +277,23 @@
     font-size: 12vw;
   }
   
-  .display-4 {
+  .display-3 {
     font-size: 2.5vw;
-  }  
+  }
+
+  .display-4 {
+    font-size: 2vw;
+  }
 }
 
 @media (min-width:992px)
 {
   .wrapper-text {
-    bottom: 9vh;
+    bottom: 7vh;
     left: 7vw;
   }
   
+  .ipglogo {
+    width: 25vw;
+  }
 }
