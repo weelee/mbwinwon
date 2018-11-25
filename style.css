@@ -1,0 +1,195 @@
+@font-face {
+  font-family: 'Ice Kingdom';
+  src: 
+    url('font/icekingdom.woff') format('woff');
+}
+
+.position-relative {
+  position: relative;
+}
+
+.text-icekingdom {
+  color: #337abe;
+}
+
+.text-glow {
+  text-shadow: 0 0 19px #fff;
+}
+
+.font-icekingdom {
+  font-family: 'Ice Kingdom', serif;
+}
+
+.display-1 {
+  font-size: 12vw;
+}
+
+.display-4 {
+  font-size: 2.5vw;
+}
+
+.emph {
+  display: inline-block;
+  font-size: 1.3em;
+  margin-left: -0.2em;
+  transform: translateY(0.1em);
+}
+
+.norm {
+  display: inline-block;
+  margin-left: -0.2em;
+}
+
+.mr-condensed {
+  margin-right: -0.1em;
+}
+
+.line-height-08 {
+  line-height: 0.8;
+}
+
+.wrapper-text {
+  position: absolute;
+  bottom: 9vh;
+  left: 7vw;
+}
+
+.my-0 {
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+.fill {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+}
+
+.overflow-hidden {
+  overflow: hidden;
+}
+
+.z-index-0 {
+  z-index: 0;
+}
+
+.z-index-1 {
+  z-index: 1;
+}
+
+.bg-gradient {
+  background: linear-gradient(to bottom,  #5ea7e9 0%,#ade9f8 100%); /* W3C */
+}
+
+.opacity-0333 {
+  opacity: 0.333;
+}
+
+.opacity-05 {
+  opacity: 0.5;
+}
+
+.bg-snowflakes {
+  background-image: url('img/bg_snowflakes.png');
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.bigflake {
+  position: absolute;
+  width: 50vw;
+  min-width: 240px;
+  max-width: 960px;
+  height: auto;
+  top: 0;
+  right: 7vw;
+}
+
+.snowflakes .flake {
+  display: inline-block;
+  animation: snowflakes 3s linear 2s 20;
+  position: absolute;
+  animation-timing-function: ease-in;
+  top: -75px;
+}
+
+@keyframes snowflakes {
+  0% {
+    transform: translate3d(0, 0, 0) rotate(0deg) scale(0.7);
+  }
+  100% {
+    transform: translate3d(15px, calc(100vh + 75px), 0px) rotate(360deg) scale(0.5);
+  };
+}
+
+.size-1 {
+  width: 2vw;
+  min-width: 15px;
+  height: 2vw;
+  min-height: 15px;
+}
+
+.size-2 {
+  width: 2.333vw;
+  min-width: 20px;
+  height: 2.333vw;
+  min-height: 20px;
+}
+
+.size-3 {
+  width: 2.7vw;
+  min-width: 25px;
+  height: 2.7vw;
+  min-height: 25px;
+}
+
+.size-4 {
+  width: 3vw;
+  min-height: 30px;
+  height: 3vw;
+  min-width: 30px;
+}
+
+.size-5 {
+  width: 3.3vw;
+  min-width: 35px;
+  height: 3.3vw;
+  min-height: 35px;
+}
+
+.opacity-1 {
+  opacity: 0.5;
+}
+
+.opacity-2 {
+  opacity: 0.6;
+}
+
+.opacity-3 {
+  opacity: 0.7;
+}
+
+.opacity-4 {
+  opacity: 0.8;
+}
+
+.opacity-5 {
+  opacity: 0.9;
+}
+
+.snowflakes i:nth-child(3n) {
+  animation-iteration-count: infinite;
+  transform-origin: right -45px;
+}
+
+.snowflakes i:nth-child(3n+1) {
+  animation-iteration-count: infinite;
+  transform-origin: right -30px;
+}
+
+.snowflakes i:nth-child(3n+2) {
+  animation-iteration-count: infinite;
+  transform-origin: right -15px;
+}
