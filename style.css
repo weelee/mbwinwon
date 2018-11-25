@@ -17,8 +17,14 @@
   0% {
     opacity: 0.333;
   }
+  25%  {
+    opacity: 0.55;
+  }
   50%  {
-    opacity: 0.5
+    opacity: 0.333;
+  }
+  75% {
+    opacity: 0.25;
   }
   100% {
     opacity: 0.333;
@@ -27,7 +33,7 @@
 
 .pulse {
   animation-name: pulse;
-  animation-duration: 5s;
+  animation-duration: 15s;
   animation-iteration-count: infinite;
   animation-direction: normal;
   animation-timing-function: ease-in-out;
