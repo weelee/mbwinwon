@@ -4,6 +4,35 @@
     url('font/icekingdom.woff') format('woff');
 }
 
+@keyframes snowflakes {
+  0% {
+    transform: translate3d(0, 0, 0) rotate(0deg) scale(0.7);
+  }
+  100% {
+    transform: translate3d(15px, calc(100vh + 75px), 0px) rotate(360deg) scale(0.5);
+  };
+}
+
+@keyframes pulse {
+  0% {
+    opacity: 0.333;
+  }
+  50%  {
+    opacity: 0.5
+  }
+  100% {
+    opacity: 0.333;
+  };
+}
+
+.pulse {
+  animation-name: pulse;
+  animation-duration: 5s;
+  animation-iteration-count: infinite;
+  animation-direction: normal;
+  animation-timing-function: ease-in-out;
+}
+
 .position-relative {
   position: relative;
 }
@@ -31,17 +60,25 @@
 .emph {
   display: inline-block;
   font-size: 1.3em;
-  margin-left: -0.2em;
+  margin-right: -0.1em;
   transform: translateY(0.1em);
+}
+
+.d-inline-block  {
+  display: inline-block;
 }
 
 .norm {
   display: inline-block;
-  margin-left: -0.2em;
+  margin-right: -0.2em;
 }
 
 .mr-condensed {
-  margin-right: -0.1em;
+  margin-right: -0.2em;
+}
+
+.mr-0 {
+  margin-right: 0;
 }
 
 .line-height-08 {
@@ -50,7 +87,7 @@
 
 .wrapper-text {
   position: absolute;
-  bottom: 9vh;
+  bottom: 15vh;
   left: 7vw;
 }
 
@@ -114,15 +151,6 @@
   top: -75px;
 }
 
-@keyframes snowflakes {
-  0% {
-    transform: translate3d(0, 0, 0) rotate(0deg) scale(0.7);
-  }
-  100% {
-    transform: translate3d(15px, calc(100vh + 75px), 0px) rotate(360deg) scale(0.5);
-  };
-}
-
 .size-1 {
   width: 2vw;
   min-width: 15px;
@@ -159,15 +187,15 @@
 }
 
 .opacity-1 {
-  opacity: 0.5;
+  opacity: 0.65;
 }
 
 .opacity-2 {
-  opacity: 0.6;
+  opacity: 0.7;
 }
 
 .opacity-3 {
-  opacity: 0.7;
+  opacity: 0.75;
 }
 
 .opacity-4 {
@@ -175,7 +203,7 @@
 }
 
 .opacity-5 {
-  opacity: 0.9;
+  opacity: 0.85;
 }
 
 .snowflakes i:nth-child(3n) {
@@ -196,11 +224,11 @@
 @media (min-width:576px)
 {
   .display-1 {
-    font-size: 18vw;
+    font-size: 14vw;
   }
   
   .display-4 {
-    font-size: 3.75vw;
+    font-size: 2.75vw;
   }  
 }
 
@@ -213,4 +241,13 @@
   .display-4 {
     font-size: 2.5vw;
   }  
+}
+
+@media (min-width:992px)
+{
+  .wrapper-text {
+    bottom: 9vh;
+    left: 7vw;
+  }
+  
 }
