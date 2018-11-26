@@ -6,10 +6,10 @@
 
 @keyframes snowflakes {
   0% {
-    transform: translate3d(0, 0, 0) rotate(0deg) scale(0.7);
+    transform: translate3d(-5vw, 0, 0) rotate(0deg) scale(0.7);
   }
   100% {
-    transform: translate3d(15px, calc(100vh + 75px), 0px) rotate(360deg) scale(0.5);
+    transform: translate3d(5vw, calc(100vh + 75px), 0px) rotate(360deg) scale(0.5);
   };
 }
 
