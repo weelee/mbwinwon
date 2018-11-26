@@ -31,6 +31,78 @@
   };
 }
 
+@keyframes flare-1 {
+  0% {
+    opacity: 0;
+  }
+  25%  {
+    opacity: 0.375;
+  }
+  50%  {
+    opacity: 0.75;
+  }
+  75% {
+    opacity: 0.375;
+  }
+  100% {
+    opacity: 0;
+  };
+}
+
+@keyframes flare-2 {
+  0% {
+    opacity: 0.375;
+  }
+  25%  {
+    opacity: 0.75;
+  }
+  50%  {
+    opacity: 0.375;
+  }
+  75% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 0.375;
+  };
+}
+
+@keyframes flare-3 {
+  0% {
+    opacity: 0.75;
+  }
+  25%  {
+    opacity: 0.375;
+  }
+  50%  {
+    opacity: 0;
+  }
+  75% {
+    opacity: 0.375;
+  }
+  100% {
+    opacity: 0.75;
+  };
+}
+
+@keyframes flare-4 {
+  0% {
+    opacity: 0.375;
+  }
+  25%  {
+    opacity: 0;
+  }
+  50%  {
+    opacity: 0.375;
+  }
+  75% {
+    opacity: 0.75;
+  }
+  100% {
+    opacity: 0.375;
+  };
+}
+
 .link-icekingdom {
   text-decoration: none;
   border-bottom: dashed 1px #337abe;
@@ -61,11 +133,11 @@
 }
 
 .display-1 {
-  font-size: 25vw;
+  font-size: 24vw;
 }
 
 .display-3 {
-  font-size: 5vw;
+  font-size: 4.75vw;
 }
 
 .display-4 {
@@ -102,7 +174,7 @@
 
 .wrapper-text {
   position: absolute;
-  bottom: 17vh;
+  bottom: 25vh;
   left: 7vw;
 }
 
@@ -172,6 +244,45 @@
   height: auto;
   top: 0;
   right: 7vw;
+}
+
+.img-fluid {
+  max-width: 100%;
+  height:auto;
+}
+
+.flare {
+  position: absolute;
+  width: 33%;
+  height: auto;
+  animation-duration: 5s;
+  animation-iteration-count: infinite;
+  animation-direction: normal;
+  animation-timing-function: ease-in-out;
+}
+
+.flare.flare-1 {
+  animation-name: flare-1;
+  top: 25%;
+  left: 7%;
+}
+
+.flare.flare-2 {
+  animation-name: flare-2;
+  bottom: 15%;
+  right: 11%;
+}
+
+.flare.flare-3 {
+  animation-name: flare-3;
+  top: 10%;
+  right: 15%;
+}
+
+.flare.flare-4 {
+  animation-name: flare-4;
+  bottom: 4%;
+  left: 28%;
 }
 
 .snowflakes .flake {
@@ -264,6 +375,10 @@
 
   .display-4 {
     font-size: 2.75vw;
+  }
+
+  .wrapper-text {
+    bottom: 7vh;
   }
 
   .ipglogo {
