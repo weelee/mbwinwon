@@ -160,7 +160,7 @@
 .ipglogo {
   position: absolute;
   right: 7vw;
-  bottom: 7vw;
+  bottom: 11vh;
   width: 75vw;
   height: auto;
 }
@@ -284,6 +284,7 @@
   .display-4 {
     font-size: 2vw;
   }
+
 }
 
 @media (min-width:992px)
@@ -295,5 +296,6 @@
   
   .ipglogo {
     width: 25vw;
+    bottom: 7vh;
   }
 }
