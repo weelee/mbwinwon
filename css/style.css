@@ -1,7 +1,7 @@
 @font-face {
   font-family: 'Ice Kingdom';
   src: 
-    url('font/icekingdom.woff') format('woff');
+    url('../font/icekingdom.woff') format('woff');
 }
 
 @keyframes snowflakes {
@@ -136,7 +136,7 @@ body {
 }
 
 .text-icekingdom {
-  color: #2a5f9b;
+  color: #3367a4;
 }
 
 .text-glow {
@@ -149,6 +149,10 @@ body {
 
 .display-1 {
   font-size: 24vw;
+}
+
+.display-2 {
+  font-size: 8vw;
 }
 
 .display-3 {
@@ -179,6 +183,15 @@ body {
   margin-right: -0.2em;
 }
 
+.ml-condensed {
+  margin-left: -0.2em;
+}
+
+.mx-condensed  {
+  margin-right: -0.2em;
+  margin-left: -0.2em;
+}
+
 .mr-0 {
   margin-right: 0;
 }
@@ -192,12 +205,30 @@ body {
   margin-bottom: 0;
 }
 
+.my-1 {
+  margin-top: 0.25rem;
+  margin-bottom: 0.25rem;
+}
+
+.my-2 {
+  margin-top: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
 .mt-0 {
   margin-top: 0;
 }
 
 .mb-0 {
   margin-bottom: 0;
+}
+
+.letter-spacing-025 {
+  letter-spacing: 0.25rem;
+}
+
+.letter-spacing-05 {
+  letter-spacing: 0.5rem;
 }
 
 .fill {
@@ -232,8 +263,17 @@ body {
   opacity: 0.5;
 }
 
+.opacity-077 {
+  opacity: 0.77;
+}
+
+.transition-all-0333 {
+  transition: all 0.333s;
+  transition-timing-function: ease-out;
+}
+
 .bg-snowflakes {
-  background-image: url('img/bg_snowflakes.png');
+  background-image: url('../img/bg_snowflakes.png');
   background-size: cover;
   background-repeat: no-repeat;
 }
@@ -247,9 +287,14 @@ body {
   right: 7vw;
 }
 
+.bigflake-program {
+  width: 33vw;
+  right: 3vw;
+}
+
 .img-fluid {
   max-width: 100%;
-  height:auto;
+  height: auto;
 }
 
 .flare {
@@ -329,6 +374,10 @@ body {
   min-height: 35px;
 }
 
+.opacity-0 {
+  opacity: 0;
+}
+
 .opacity-1 {
   opacity: 0.65;
 }
@@ -382,6 +431,12 @@ body {
   left: 7vw;
 }
 
+.wrapper-program {
+  position: absolute;
+  bottom: 39vh;
+  left: 7vw;
+}
+
 .wrapper-samplecode {
   top: 5vh;
   right: 14vw;
@@ -403,6 +458,10 @@ body {
     font-size: 14vw;
   }
   
+  .display-2 {
+    font-size: 7vw;
+  }
+
   .display-3 {
     font-size: 3vw;
   }
@@ -444,6 +503,10 @@ body {
     font-size: 12vw;
   }
   
+  .display-2 {
+    font-size: 5vw;
+  }
+
   .display-3 {
     font-size: 2.5vw;
   }
@@ -474,8 +537,17 @@ body {
 @media (min-width:992px)
 {
   .wrapper-text {
-    bottom: 7vh;
+    bottom: 20vh;
     left: 7vw;
+  }
+
+  .wrapper-text.with-code {
+    bottom: 7vh;
+  }
+
+  .wrapper-text-program {
+    bottom: 7vh;
+    opacity: 0.7;
   }
   
   .ipglogo {
