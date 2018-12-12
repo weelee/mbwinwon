@@ -241,8 +241,8 @@
     });
 
     $('#wraptitle .sparkle').sparkleh ({
-      count: 30,
-      overlap: 10,
+      count: 50,
+      overlap: 15,
     });
 
     $('#wraptitle .sparkle').sparkles ();
