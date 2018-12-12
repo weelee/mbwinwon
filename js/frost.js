@@ -97,9 +97,6 @@
     switch (key)
     {
       case 48:
-        screen_blank ();
-        break;
-
       case 49:
       case 50:
       case 51:
@@ -117,7 +114,7 @@
         break;
 
       case 66:
-        show_program ('b');
+        screen_blank ();
         break;
 
       case 67:
@@ -150,6 +147,70 @@
 
       case 74:
         show_program ('j');
+        break;
+
+      case 75:
+        show_program ('k');
+        break;
+
+      case 76:
+        show_program ('l');
+        break;
+
+      case 77:
+        show_program ('m');
+        break;
+
+      case 78:
+        show_program ('n');
+        break;
+
+      case 79:
+        show_program ('o');
+        break;
+
+      case 80:
+        show_program ('p');
+        break;
+
+      case 81:
+        show_program ('q');
+        break;
+
+      case 82:
+        show_program ('r');
+        break;
+
+      case 83:
+        show_program ('s');
+        break;
+
+      case 84:
+        show_program ('t');
+        break;
+
+      case 85:
+        show_program ('u');
+        break;
+
+      case 86:
+        show_program ('v');
+        break;
+
+      case 87:
+        show_program ('w');
+        break;
+
+      case 88:
+        show_program ('x');
+        break;
+
+      case 89:
+        show_program ('y');
+        break;
+
+      case 90:
+        show_program ('z');
         break;
 
       default:
