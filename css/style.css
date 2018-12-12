@@ -106,6 +106,7 @@
 body {
   margin: 0;
   padding: 0;
+  font-family: sans-serif;
 }
 
 .svg-glow path,
@@ -113,6 +114,25 @@ body {
   box-shadow: #5ea7e9;
 }
 
+.d-none {
+  display: none !important;
+}
+
+.d-flex {
+  display: flex;
+}
+
+.align-items-center {
+  align-items: center;
+}
+
+.justify-content-center {
+  justify-content: center;
+}
+
+.d-inline-block {
+  display: inline-block;
+}
 
 .link-icekingdom {
   text-decoration: none;
@@ -141,6 +161,14 @@ body {
 
 .text-glow {
   text-shadow: 0 0 19px #fff;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.text-white {
+  color: #fff;
 }
 
 .font-icekingdom {
@@ -251,8 +279,16 @@ body {
   z-index: 1;
 }
 
+.bg-black {
+  background-color: #000;
+}
+
 .bg-gradient {
   background: linear-gradient(to bottom,  #5ea7e9 0%,#ade9f8 100%); /* W3C */
+}
+
+.opacity-01 {
+  opacity: 0.1;
 }
 
 .opacity-0333 {

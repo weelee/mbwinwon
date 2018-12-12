@@ -25,7 +25,7 @@ setInterval (
     </script>
   </head>
   <body>
-    <div class="bg-gradient fill wrapper-all z-index-0 overflow-hidden">
+    <div id="program" class="bg-gradient fill wrapper-all z-index-0 overflow-hidden">
       <div class="bg-snowflakes fill z-index-0 opacity-0333 pulse"></div>
 
       <div 
@@ -265,5 +265,59 @@ setInterval (
       <img src="img/ipgmbwhite.svg" class="ipglogo position-relative z-index-0">
 
     </div>
+
+    <div id="show" class="fill bg-black z-index-1 transition-all-1 opacity-0 d-none">
+
+      <audio id="show-1" class="show-item opacity-0" data-title="circle.1">
+        <source src="media/lionking.wav" type="audio/wav">
+      </audio>
+
+      <audio id="show-2" class="show-item opacity-0" data-title="morn.2">
+        <source src="media/morningsong.wav" type="audio/wav">
+      </audio>
+
+      <audio id="show-3" class="show-item opacity-0" data-title="sugar.3">
+        <source src="media/sugarplumfairy.wav" type="audio/wav">
+      </audio>
+
+      <audio id="show-4" class="show-item opacity-0" data-title="thun.4">
+        <source src="media/thunder.wav" type="audio/wav">
+      </audio>
+
+      <video id="show-5" class="show-item opacity-0 fill" data-title="peng.5">
+        <source src="media/penguin.mp4" type="video/mp4">
+      </video>
+
+      <!--div 
+        id="show-6" 
+        class="show-item fill d-flex align-items-center justify-content-center transition-all-1 opacity-0" 
+        data-title="chant.6"
+      >
+        <h2 class="display-2 font-icekingdom text-white text-center letter-spacing-05">
+          Ra Ra Ah Ah Ah<br />
+          Ro Ma Ro Ma Ma<br />
+          Ga Ga Ooh La La
+        </h2>
+      </div-->
+
+      <video id="show-6" class="show-item fill opacity-0" data-title="bad.6">
+        <source src="media/badromance.mp4" type="video/mp4">
+      </video>
+
+      <video id="show-7" class="show-item fill opacity-0" data-title="he.7">
+        <source src="media/he-man.mp4" type="video/mp4">
+      </video>
+
+      <audio id="show-8" class="show-item opacity-0" data-title="magic.8">
+        <source src="media/magic.wav" type="audio/wav">
+      </audio>
+
+      <h3 
+        id="show-code"
+        class="my-0 position-absolute text-white opacity-0333 z-index-1"
+        style="bottom:1rem; right:1rem;"
+      ></h3>
+    </div>
+
   </body>
 </html>

@@ -1,6 +1,10 @@
 /* flake JS */
 (function ($) {
 
+  var mode = "program";
+
+  var currentShow = 0;
+
   $.fn.makeflake = function () {
     var snowflake = this;
     var maxflake = 128;
@@ -43,6 +47,8 @@
 
   function screen_blank ()
   {
+    if (mode !== "program") { console.log ("not in program mode"); return; }
+
     hide_program_all ();
     $('#bigflake').removeClass ("bigflake-program");
     $('#mbww').removeClass ("display-2").addClass ("display-1");
@@ -53,6 +59,8 @@
 
   function screen_program ()
   {
+    if (mode !== "program") { console.log ("not in program mode"); return; }
+
     $('#bigflake').addClass ("bigflake-program");
     $('#mbww').addClass ("display-2").removeClass ("display-1");
     $('#hash').addClass ("display-5").removeClass ("display-3");
@@ -62,6 +70,8 @@
 
   function hide_program_all ()
   {
+    if (mode !== "program") { console.log ("not in program mode"); return; }
+
     $('.wrapper-program').each (function (index, item) {
       if (!$(item).hasClass ("opacity-0"))
       {
@@ -73,6 +83,8 @@
 
   function load_program (ind, delay)
   {
+    if (mode !== "program") { console.log ("not in program mode"); return; }
+
     if (delay ==  undefined) { delay = 500; }
     setTimeout (function () {
       $('.wrapper-program').each (function (index, item) {
@@ -92,10 +104,90 @@
 
   function show_program (ind)
   {
+    if (mode !== "program") { console.log ("not in program mode"); return; }
     var currentProgram = $('.wrapper-program').filter(':not(.opacity-0)').length > 0;
     screen_program ();
     hide_program_all ();
     load_program (ind, (currentProgram) ? 500 : 0);
+  }
+
+  function start_show () {
+    mode = "show";
+
+    $('#show').removeClass ("d-none");
+
+    setTimeout (function () {
+      $('#show').removeClass ("opacity-0");
+    }, 333);
+
+    setTimeout (function () {
+      $('#program').addClass ("d-none");
+    }, 1333);
+  }
+
+  function end_show () {
+    if (mode !== "show") { return; }
+
+    $('#program').removeClass ("d-none");
+    $('#show').addClass ("opacity-0");
+
+    setTimeout (function () {
+      $('#show').addClass ("d-none");
+    }, 1333);
+
+    mode = "program";
+  }
+
+  function show_item_hide (idx) {
+    if (mode !== "show") { console.log ("not in show mode"); return; }
+
+    if (idx === undefined) { idx = -1; }
+    $('.show-item').each (function (index, item) {
+      if (!$(item).hasClass ("opacity-0") || !$(item).attr ('id') === ("show-" + idx))
+      {
+        $(item).addClass ("opacity-0");
+        $('.show-item[data-follow="show-' + idx + '"]').addClass ("opacity-0");
+      }
+    });
+  }
+
+  function set_show_code (idx) {
+    if (mode !== "show") { console.log ("not in show mode"); return; }
+    if ($('#show-' + idx).length > 0)
+    {
+      $('#show-code').text ($('#show-' + idx).attr ('data-title'));
+      currentShow = idx;
+    }
+    else
+    {
+      $('#show-code').text ("");
+      currentShow = -1;
+    }
+  }
+
+  function media_show_item (idx) {
+    if (mode !== "show") { console.log ("not in show mode"); return; }
+
+    show_item_hide (idx);
+    set_show_code (idx);
+    setTimeout (function () {
+      $('#show-' + idx).removeClass ("opacity-0");
+      $('.show-item[data-follow="show-' + idx + '"]').removeClass ("opacity-0");
+    }, 999);
+  }
+
+  function media_play_item ()
+  {
+    if (mode !== "show") { console.log ("not in show mode"); return; }
+    $('#show-' + currentShow).trigger ("play");
+  }
+
+  function media_stop_all ()
+  {
+    $('.show-item').each (function (index, item) {
+      $(item).trigger ("pause");
+      $(item)[0].currentTime = 0;
+    });
   }
 
   $(document).on ("keyup.snowflake", function (e) {
@@ -103,6 +195,24 @@
     console.log (key);
     switch (key)
     {
+      // [Enter]
+      case 13:
+        media_stop_all ();
+        media_play_item ();
+        break;
+      
+      // [Space]
+      case 32:
+        media_stop_all ();
+        break;
+
+      // [Esc]
+      case 27:
+        screen_blank ();
+        end_show ();
+        show_item_hide ();
+        break;
+
       case 48:
       case 49:
       case 50:
@@ -114,6 +224,7 @@
       case 56:
       case 57:
         show_program (key - 48);
+        media_show_item (key - 48);
         break;
       
       case 65:
@@ -121,8 +232,7 @@
         break;
 
       case 66:
-      case 27:
-        screen_blank ();
+        show_program ('b');
         break;
 
       case 67:
@@ -190,7 +300,8 @@
         break;
 
       case 83:
-        show_program ('s');
+        // show_program ('s');
+        start_show ();
         break;
 
       case 84:
