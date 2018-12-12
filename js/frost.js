@@ -41,23 +41,12 @@
     console.log ('Generated ' + $(snowflake).children ().length + ' flakes');
   };
 
-  function hide_program_all ()
-  {
-    $('.wrapper-program').each (function (index, item) {
-      if (!$(item).hasClass ("opacity-0"))
-      {
-        $(item).addClass ("opacity-0");
-        $(item).find (".sparkle").sparklex ();
-      }
-    });
-  }
-
   function screen_blank ()
   {
     hide_program_all ();
     $('#bigflake').removeClass ("bigflake-program");
     $('#mbww').removeClass ("display-2").addClass ("display-1");
-    $('#hash').removeClass ("display-4").addClass ("display-3");
+    $('#hash').removeClass ("display-5").addClass ("display-3");
     $('#wraptitle').removeClass ("wrapper-text-program").addClass ("display-3");
     $('#wraptitle .sparkle').sparkles ();
   }
@@ -66,34 +55,47 @@
   {
     $('#bigflake').addClass ("bigflake-program");
     $('#mbww').addClass ("display-2").removeClass ("display-1");
-    $('#hash').addClass ("display-4").removeClass ("display-3");
+    $('#hash').addClass ("display-5").removeClass ("display-3");
     $('#wraptitle').addClass ("wrapper-text-program").removeClass ("display-3");
     $('#wraptitle .sparkle').sparklex ();
   }
 
-  function load_program (ind)
+  function hide_program_all ()
   {
+    $('.wrapper-program').each (function (index, item) {
+      if (!$(item).hasClass ("opacity-0"))
+      {
+        $(item).addClass ("opacity-0 scale-05");
+        $(item).find (".sparkle").sparklex ();
+      }
+    });
+  }
+
+  function load_program (ind, delay)
+  {
+    if (delay ==  undefined) { delay = 500; }
     setTimeout (function () {
       $('.wrapper-program').each (function (index, item) {
         if ($(item).attr ('id') == "program-" + ind)
         {
-          $(item).removeClass ("opacity-0");
+          $(item).removeClass ("opacity-0 scale-05 scale-200");
           $(item).find (".sparkle").sparkles ();
         }
         else
         {
-          $(item).addClass ("opacity-0");
+          $(item).addClass ("opacity-0 scale-05");
           $(item).find (".sparkle").sparklex ();
         }
       });
-    }, 333);
+    }, delay);
   }
 
   function show_program (ind)
   {
+    var currentProgram = $('.wrapper-program').filter(':not(.opacity-0)').length > 0;
     screen_program ();
     hide_program_all ();
-    load_program (ind);
+    load_program (ind, (currentProgram) ? 500 : 0);
   }
 
   $(document).on ("keyup.snowflake", function (e) {

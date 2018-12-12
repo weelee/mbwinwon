@@ -267,9 +267,19 @@ body {
   opacity: 0.77;
 }
 
+.scale-05 {
+  transform: scale(0.5);
+  transform-origin: 33% 50%;
+}
+
 .transition-all-0333 {
   transition: all 0.333s;
-  transition-timing-function: ease-out;
+  transition-timing-function: ease-in-out;
+}
+
+.transition-all-1 {
+  transition: all 1s;
+  transition-timing-function: ease-in-out;
 }
 
 .bg-snowflakes {
@@ -433,8 +443,14 @@ body {
 
 .wrapper-program {
   position: absolute;
-  bottom: 39vh;
+  height: 0;
+  overflow: visible;
+  top: 43vh;
   left: 7vw;
+}
+
+.wrapper-program .sparkle {
+  transform: translateY(-50%);
 }
 
 .wrapper-samplecode {
@@ -513,6 +529,10 @@ body {
 
   .display-4 {
     font-size: 2vw;
+  }
+
+  .display-5 {
+    font-size: 1.5vw;
   }
 
   .wrapper-samplecode {
