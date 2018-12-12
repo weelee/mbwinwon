@@ -7,12 +7,18 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="css/style.css">
     <script src="js/jquery.min.js"></script>
+    <script src="js/sparkle.js"></script>
     <script src="js/frost.js"></script>
     <script>
-setInterval (function () {
-  var container = document.getElementById ('snowflakes');
-  var tmp = container.innerHTML;
-  container.innerHTML= tmp;
+setInterval (
+  function () {
+    var snowflakes = document.getElementById ('snowflakes');
+    var tmp = snowflakes.innerHTML;
+    snowflakes.innerHTML= tmp;
+
+    var bigflake = document.getElementById ('bigflake');
+    var tmp = bigflake.innerHTML;
+    bigflake.innerHTML= tmp;
   }, 
   300000
 );
@@ -42,176 +48,216 @@ setInterval (function () {
         id="program-w"
         class="wrapper-program position-relative z-index-0 transition-all-0333 opacity-0"
       >
-        <h1 class="display-1 font-icekingdom text-icekingdom text-glow my-2 line-height-08 letter-spacing-025">Welcome</h1>
+        <div class="sparkle">
+          <h1 class="display-1 font-icekingdom text-icekingdom text-glow my-2 line-height-08 letter-spacing-025">Welcome</h1>
+        </div>
       </div>
 
       <div
         id="program-r"
         class="wrapper-program position-relative z-index-0 transition-all-0333 opacity-0"
       >
-        <h3 class="display-2 font-icekingdom text-icekingdom text-glow my-2 line-height-08 letter-spacing-025">Opening address by</h3>
-        <h1 class="display-1 font-icekingdom text-icekingdom text-glow my-2 line-height-08 letter-spacing-05">Rashmi</h1>
+        <div class="sparkle">
+          <h3 class="display-2 font-icekingdom text-icekingdom text-glow my-2 line-height-08 letter-spacing-025">Opening address by</h3>
+          <h1 class="display-1 font-icekingdom text-icekingdom text-glow my-2 line-height-08 letter-spacing-05">Rashmi</h1>
+        </div>
       </div>
 
       <div
         id="program-o"
         class="wrapper-program position-relative z-index-0 transition-all-0333 opacity-0"
       >
-        <h3 class="display-2 font-icekingdom text-icekingdom text-glow my-2 line-height-08 letter-spacing-025">The Opening</h3>
-        <h1 class="display-1 font-icekingdom text-icekingdom text-glow my-2 line-height-08 letter-spacing-05">Show</h1>
+        <div class="sparkle">
+          <h3 class="display-2 font-icekingdom text-icekingdom text-glow my-2 line-height-08 letter-spacing-025">The Opening</h3>
+          <h1 class="display-1 font-icekingdom text-icekingdom text-glow my-2 line-height-08 letter-spacing-05">Show</h1>
+        </div>
       </div>
 
       <div
         id="program-l"
         class="wrapper-program position-relative z-index-0 transition-all-0333 opacity-0"
       >
-        <h1 class="display-1 font-icekingdom text-icekingdom text-glow my-2 line-height-08">Lucky Dr<span class="mr-condensed">a</span>w</h1>
+        <div class="sparkle">
+          <h1 class="display-1 font-icekingdom text-icekingdom text-glow my-2 line-height-08">Lucky Dr<span class="mr-condensed">a</span>w</h1>
+        </div>
       </div>
 
       <div
         id="program-i"
         class="wrapper-program position-relative z-index-0 transition-all-0333 opacity-0"
       >
-        <h1 class="display-1 font-icekingdom text-icekingdom text-glow my-2 line-height-08">Insperience</h1>
-        <h3 class="display-2 font-icekingdom text-icekingdom text-glow my-2 line-height-08 letter-spacing-025">Moment</h3>
+        <div class="sparkle">
+          <h1 class="display-1 font-icekingdom text-icekingdom text-glow my-2 line-height-08">Insperience</h1>
+          <h3 class="display-2 font-icekingdom text-icekingdom text-glow my-2 line-height-08 letter-spacing-025">Moment</h3>
+        </div>
       </div>
 
       <div
         id="program-a"
         class="wrapper-program position-relative z-index-0 transition-all-0333 opacity-0"
       >
-        <h3 class="display-2 font-icekingdom text-icekingdom text-glow my-2 line-height-08 letter-spacing-025"><small>The</small> MediaBrands<br /><small>Winter Wonderland</small></h3>
-        <h1 class="display-1 font-icekingdom text-icekingdom text-glow my-2 line-height-08"><span class="mr-condensed">A</span>wards</h1>
+        <div class="sparkle">
+          <h3 class="display-2 font-icekingdom text-icekingdom text-glow my-2 line-height-08 letter-spacing-025"><small>The</small> MediaBrands<br /><small>Winter Wonderland</small></h3>
+          <h1 class="display-1 font-icekingdom text-icekingdom text-glow my-2 line-height-08"><span class="mr-condensed">A</span>wards</h1>
+        </div>
       </div>
 
       <div
         id="program-c"
         class="wrapper-program position-relative z-index-0 transition-all-0333 opacity-0"
       >
-        <h3 class="display-2 font-icekingdom text-icekingdom text-glow my-2 line-height-08 letter-spacing-025">Stand-up</h3>
-        <h1 class="display-1 font-icekingdom text-icekingdom text-glow my-2 line-height-08">Comedy</h1>
+        <div class="sparkle">
+          <h3 class="display-2 font-icekingdom text-icekingdom text-glow my-2 line-height-08 letter-spacing-025">Stand-up</h3>
+          <h1 class="display-1 font-icekingdom text-icekingdom text-glow my-2 line-height-08">Comedy</h1>
+        </div>
       </div>
 
       <div
         id="program-d"
         class="wrapper-program position-relative z-index-0 transition-all-0333 opacity-0"
       >
-        <h1 class="display-1 font-icekingdom text-icekingdom text-glow my-2 line-height-08">Best Dress</h1>
-        <h2 class="display-2 font-icekingdom text-icekingdom text-glow my-2 line-height-08"><span class="mr-condensed">A</span>ward</h2>
+        <div class="sparkle">
+          <h1 class="display-1 font-icekingdom text-icekingdom text-glow my-2 line-height-08">Best Dress</h1>
+          <h2 class="display-2 font-icekingdom text-icekingdom text-glow my-2 line-height-08"><span class="mr-condensed">A</span>ward</h2>
+        </div>
       </div>
 
       <div
         id="program-f"
         class="wrapper-program position-relative z-index-0 transition-all-0333 opacity-0"
       >
-        <h3 class="display-2 font-icekingdom text-icekingdom text-glow my-2 line-height-08 letter-spacing-025">MBDT Kuala Lumpur</h3>
-        <h1 class="display-1 font-icekingdom text-icekingdom text-glow my-2 line-height-08">Family Photo</h1>
+        <div class="sparkle">
+          <h3 class="display-2 font-icekingdom text-icekingdom text-glow my-2 line-height-08 letter-spacing-025">MBDT Kuala Lumpur</h3>
+          <h1 class="display-1 font-icekingdom text-icekingdom text-glow my-2 line-height-08">Family Photo</h1>
+        </div>
       </div>
 
       <div
         id="program-1"
         class="wrapper-program position-relative z-index-0 transition-all-0333 opacity-0"
       >
-        <h3 class="display-2 font-icekingdom text-icekingdom text-glow my-2 line-height-08 letter-spacing-025"><small>The MB<span class="ml-condensed">W</span><span class="ml-condensed">W</span> A<span class="mx-condensed">w</span>ards</small></h3>
-        <h1 class="display-1 font-icekingdom text-icekingdom text-glow my-2 line-height-08"><span class="mr-condensed">A</span>ward #1</h1>
+        <div class="sparkle">
+          <h3 class="display-2 font-icekingdom text-icekingdom text-glow my-2 line-height-08 letter-spacing-025"><small>The MB<span class="ml-condensed">W</span><span class="ml-condensed">W</span> A<span class="mx-condensed">w</span>ards</small></h3>
+          <h1 class="display-1 font-icekingdom text-icekingdom text-glow my-2 line-height-08"><span class="mr-condensed">A</span>ward #1</h1>
+        </div>
       </div>
 
       <div
         id="program-2"
         class="wrapper-program position-relative z-index-0 transition-all-0333 opacity-0"
       >
-        <h3 class="display-2 font-icekingdom text-icekingdom text-glow my-2 line-height-08 letter-spacing-025"><small>The MB<span class="ml-condensed">W</span><span class="ml-condensed">W</span> A<span class="mx-condensed">w</span>ards</small></h3>
-        <h1 class="display-1 font-icekingdom text-icekingdom text-glow my-2 line-height-08"><span class="mr-condensed">A</span>ward #2</h1>
+        <div class="sparkle">
+          <h3 class="display-2 font-icekingdom text-icekingdom text-glow my-2 line-height-08 letter-spacing-025"><small>The MB<span class="ml-condensed">W</span><span class="ml-condensed">W</span> A<span class="mx-condensed">w</span>ards</small></h3>
+          <h1 class="display-1 font-icekingdom text-icekingdom text-glow my-2 line-height-08"><span class="mr-condensed">A</span>ward #2</h1>
+        </div>
       </div>
 
       <div
         id="program-3"
         class="wrapper-program position-relative z-index-0 transition-all-0333 opacity-0"
       >
-        <h3 class="display-2 font-icekingdom text-icekingdom text-glow my-2 line-height-08 letter-spacing-025"><small>The MB<span class="ml-condensed">W</span><span class="ml-condensed">W</span> A<span class="mx-condensed">w</span>ards</small></h3>
-        <h1 class="display-1 font-icekingdom text-icekingdom text-glow my-2 line-height-08"><span class="mr-condensed">A</span>ward #3</h1>
+        <div class="sparkle">
+          <h3 class="display-2 font-icekingdom text-icekingdom text-glow my-2 line-height-08 letter-spacing-025"><small>The MB<span class="ml-condensed">W</span><span class="ml-condensed">W</span> A<span class="mx-condensed">w</span>ards</small></h3>
+          <h1 class="display-1 font-icekingdom text-icekingdom text-glow my-2 line-height-08"><span class="mr-condensed">A</span>ward #3</h1>
+        </div>
       </div>
 
       <div
         id="program-4"
         class="wrapper-program position-relative z-index-0 transition-all-0333 opacity-0"
       >
-        <h3 class="display-2 font-icekingdom text-icekingdom text-glow my-2 line-height-08 letter-spacing-025"><small>The MB<span class="ml-condensed">W</span><span class="ml-condensed">W</span> A<span class="mx-condensed">w</span>ards</small></h3>
-        <h1 class="display-1 font-icekingdom text-icekingdom text-glow my-2 line-height-08"><span class="mr-condensed">A</span>ward #4</h1>
+        <div class="sparkle">
+          <h3 class="display-2 font-icekingdom text-icekingdom text-glow my-2 line-height-08 letter-spacing-025"><small>The MB<span class="ml-condensed">W</span><span class="ml-condensed">W</span> A<span class="mx-condensed">w</span>ards</small></h3>
+          <h1 class="display-1 font-icekingdom text-icekingdom text-glow my-2 line-height-08"><span class="mr-condensed">A</span>ward #4</h1>
+        </div>
       </div>
 
       <div
         id="program-5"
         class="wrapper-program position-relative z-index-0 transition-all-0333 opacity-0"
       >
-        <h3 class="display-2 font-icekingdom text-icekingdom text-glow my-2 line-height-08 letter-spacing-025"><small>The MB<span class="ml-condensed">W</span><span class="ml-condensed">W</span> A<span class="mx-condensed">w</span>ards</small></h3>
-        <h1 class="display-1 font-icekingdom text-icekingdom text-glow my-2 line-height-08"><span class="mr-condensed">A</span>ward #5</h1>
+        <div class="sparkle">
+          <h3 class="display-2 font-icekingdom text-icekingdom text-glow my-2 line-height-08 letter-spacing-025"><small>The MB<span class="ml-condensed">W</span><span class="ml-condensed">W</span> A<span class="mx-condensed">w</span>ards</small></h3>
+          <h1 class="display-1 font-icekingdom text-icekingdom text-glow my-2 line-height-08"><span class="mr-condensed">A</span>ward #5</h1>
+        </div>
       </div>
 
       <div
         id="program-6"
         class="wrapper-program position-relative z-index-0 transition-all-0333 opacity-0"
       >
-        <h3 class="display-2 font-icekingdom text-icekingdom text-glow my-2 line-height-08 letter-spacing-025"><small>The MB<span class="ml-condensed">W</span><span class="ml-condensed">W</span> A<span class="mx-condensed">w</span>ards</small></h3>
-        <h1 class="display-1 font-icekingdom text-icekingdom text-glow my-2 line-height-08"><span class="mr-condensed">A</span>ward #6</h1>
+        <div class="sparkle">
+          <h3 class="display-2 font-icekingdom text-icekingdom text-glow my-2 line-height-08 letter-spacing-025"><small>The MB<span class="ml-condensed">W</span><span class="ml-condensed">W</span> A<span class="mx-condensed">w</span>ards</small></h3>
+          <h1 class="display-1 font-icekingdom text-icekingdom text-glow my-2 line-height-08"><span class="mr-condensed">A</span>ward #6</h1>
+        </div>
       </div>
 
       <div
         id="program-7"
         class="wrapper-program position-relative z-index-0 transition-all-0333 opacity-0"
       >
-        <h3 class="display-2 font-icekingdom text-icekingdom text-glow my-2 line-height-08 letter-spacing-025"><small>The MB<span class="ml-condensed">W</span><span class="ml-condensed">W</span> A<span class="mx-condensed">w</span>ards</small></h3>
-        <h1 class="display-1 font-icekingdom text-icekingdom text-glow my-2 line-height-08"><span class="mr-condensed">A</span>ward #7</h1>
+        <div class="sparkle">
+          <h3 class="display-2 font-icekingdom text-icekingdom text-glow my-2 line-height-08 letter-spacing-025"><small>The MB<span class="ml-condensed">W</span><span class="ml-condensed">W</span> A<span class="mx-condensed">w</span>ards</small></h3>
+          <h1 class="display-1 font-icekingdom text-icekingdom text-glow my-2 line-height-08"><span class="mr-condensed">A</span>ward #7</h1>
+        </div>
       </div>
 
       <div
         id="program-8"
         class="wrapper-program position-relative z-index-0 transition-all-0333 opacity-0"
       >
-        <h3 class="display-2 font-icekingdom text-icekingdom text-glow my-2 line-height-08 letter-spacing-025"><small>The MB<span class="ml-condensed">W</span><span class="ml-condensed">W</span> A<span class="mx-condensed">w</span>ards</small></h3>
-        <h1 class="display-1 font-icekingdom text-icekingdom text-glow my-2 line-height-08"><span class="mr-condensed">A</span>ward #8</h1>
+        <div class="sparkle">
+          <h3 class="display-2 font-icekingdom text-icekingdom text-glow my-2 line-height-08 letter-spacing-025"><small>The MB<span class="ml-condensed">W</span><span class="ml-condensed">W</span> A<span class="mx-condensed">w</span>ards</small></h3>
+          <h1 class="display-1 font-icekingdom text-icekingdom text-glow my-2 line-height-08"><span class="mr-condensed">A</span>ward #8</h1>
+        </div>
       </div>
 
       <div
         id="program-9"
         class="wrapper-program position-relative z-index-0 transition-all-0333 opacity-0"
       >
-        <h3 class="display-2 font-icekingdom text-icekingdom text-glow my-2 line-height-08 letter-spacing-025"><small>The MB<span class="ml-condensed">W</span><span class="ml-condensed">W</span> A<span class="mx-condensed">w</span>ards</small></h3>
-        <h1 class="display-1 font-icekingdom text-icekingdom text-glow my-2 line-height-08"><span class="mr-condensed">A</span>ward #9</h1>
+        <div class="sparkle">
+          <h3 class="display-2 font-icekingdom text-icekingdom text-glow my-2 line-height-08 letter-spacing-025"><small>The MB<span class="ml-condensed">W</span><span class="ml-condensed">W</span> A<span class="mx-condensed">w</span>ards</small></h3>
+          <h1 class="display-1 font-icekingdom text-icekingdom text-glow my-2 line-height-08"><span class="mr-condensed">A</span>ward #9</h1>
+        </div>
       </div>
 
       <div
         id="program-0"
         class="wrapper-program position-relative z-index-0 transition-all-0333 opacity-0"
       >
-        <h3 class="display-2 font-icekingdom text-icekingdom text-glow my-2 line-height-08 letter-spacing-025"><small>The MB<span class="ml-condensed">W</span><span class="ml-condensed">W</span> A<span class="mx-condensed">w</span>ards</small></h3>
-        <h1 class="display-1 font-icekingdom text-icekingdom text-glow my-2 line-height-08"><span class="mr-condensed">A</span>ward #10</h1>
+        <div class="sparkle">
+          <h3 class="display-2 font-icekingdom text-icekingdom text-glow my-2 line-height-08 letter-spacing-025"><small>The MB<span class="ml-condensed">W</span><span class="ml-condensed">W</span> A<span class="mx-condensed">w</span>ards</small></h3>
+          <h1 class="display-1 font-icekingdom text-icekingdom text-glow my-2 line-height-08"><span class="mr-condensed">A</span>ward #10</h1>
+        </div>
       </div>
 
       <div 
         id="wraptitle" 
         class="z-index-0 wrapper-text transition-all-0333"
       >
-        <h1 id="mbww" class="display-1 font-icekingdom text-icekingdom line-height-08 my-0 text-glow transition-all-0333">
-          <span class="norm mr-0">M</span>
-          <span class="norm">B</span>
-          <span class="norm">W</span>
-          <span class="norm">W</span>
-        </h1>
-        <h3 
-          id="hash" 
-          class="display-3 font-icekingdom text-icekingdom line-height-08 my-0 text-glow transition-all-0333"
-        >
-          <span class="norm">#</span>
-          <span class="emph">M</span>
-          <span class="norm">edia</span>
-          <span class="emph">B</span>
-          <span class="norm">rands</span>
-          <span class="emph mr-condensed">W</span>
-          <span class="norm">inter</span>
-          <span class="emph mr-condensed">W</span>
-          <span class="norm">onderland</span>
-        </h3>
+        <div class="sparkle">
+          <h1 id="mbww" class="display-1 font-icekingdom text-icekingdom line-height-08 my-0 text-glow transition-all-0333">
+            <span class="norm mr-0">M</span>
+            <span class="norm">B</span>
+            <span class="norm">W</span>
+            <span class="norm">W</span>
+          </h1>
+          <h3 
+            id="hash" 
+            class="display-3 font-icekingdom text-icekingdom line-height-08 my-0 text-glow transition-all-0333"
+          >
+            <span class="norm">#</span>
+            <span class="emph">M</span>
+            <span class="norm">edia</span>
+            <span class="emph">B</span>
+            <span class="norm">rands</span>
+            <span class="emph mr-condensed">W</span>
+            <span class="norm">inter</span>
+            <span class="emph mr-condensed">W</span>
+            <span class="norm">onderland</span>
+          </h3>
+        </div>
       </div>
 
       <img src="img/ipgmbwhite.svg" class="ipglogo position-relative z-index-0">
