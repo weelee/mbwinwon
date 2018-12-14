@@ -179,6 +179,7 @@
   function media_play_item ()
   {
     if (mode !== "show") { console.log ("not in show mode"); return; }
+    $('#show-' + currentShow).prop ({ 'volume': 1, });
     $('#show-' + currentShow).trigger ("play");
   }
 
@@ -188,6 +189,18 @@
       $(item).trigger ("pause");
       $(item)[0].currentTime = 0;
     });
+  }
+
+  function fadeOut (duration) {
+    if (mode !== "show") { console.log ("not in show mode"); return; }
+    if (duration == undefined) { duration = 1000; }
+    $('#show-' + currentShow).animate (
+      {
+        volume: 0,
+      },
+      duration,
+      function () { media_stop_all (); $('#show-' + currentShow).prop ({ 'volume': 1, }) }
+    );
   }
 
   $(document).on ("keyup.snowflake", function (e) {
@@ -204,6 +217,11 @@
       // [Space]
       case 32:
         media_stop_all ();
+        break;
+
+      // [Backspace]
+      case 8:
+        fadeOut (5000);
         break;
 
       // [Esc]
