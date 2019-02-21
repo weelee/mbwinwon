@@ -112,6 +112,7 @@
   }
 
   function start_show () {
+    if (mode !== "program") { return; }
     mode = "show";
 
     $('#show').removeClass ("d-none");
@@ -191,6 +192,43 @@
     });
   }
 
+  function start_memoir ()
+  {
+    if (mode !== "program") { return; }
+    mode = "memoir";
+    $('#memoir').removeClass ("d-none");
+
+    setTimeout (function () {
+      $('#memoir').removeClass ("opacity-0");
+    }, 333);
+
+    setTimeout (function () {
+      $('#program').addClass ("d-none");
+    }, 1333);
+  }
+
+  function end_memoir ()
+  {
+    if (mode !== "memoir") { return; }
+
+    $('#program').removeClass ("d-none");
+    $('#memoir').addClass ("opacity-0");
+
+    setTimeout (function () {
+      $('#memoir').addClass ("d-none");
+    }, 1333);
+
+    mode = "program";
+  }
+
+  function memoir_play ()
+  {
+    if (mode !== "memoir") { console.log ("not in memoir mode"); return; }
+    $('#show-memoir').removeClass ("opacity-0");
+    $('#show-memoir').prop ({ 'volume': 1, });
+    $('#show-memoir').trigger ("play");
+  }
+
   function fadeOut (duration) {
     if (mode !== "show") { console.log ("not in show mode"); return; }
     if (duration == undefined) { duration = 1000; }
@@ -203,6 +241,12 @@
     );
   }
 
+  function play_end ()
+  {
+    $('#show-end').prop ({ 'volume': 1, });
+    $('#show-end').trigger ("play");
+  }
+
   $(document).on ("keyup.snowflake", function (e) {
     var key = e.keyCode;
     console.log (key);
@@ -212,6 +256,7 @@
       case 13:
         media_stop_all ();
         media_play_item ();
+        memoir_play ();
         break;
       
       // [Space]
@@ -226,9 +271,17 @@
 
       // [Esc]
       case 27:
+        media_stop_all ();
         screen_blank ();
         end_show ();
+        end_memoir ();
         show_item_hide ();
+        break;
+      
+      // [End]
+      case 35:
+      case 220:
+        play_end ();
         break;
 
       case 48:
@@ -331,7 +384,8 @@
         break;
 
       case 86:
-        show_program ('v');
+        // show_program ('v');
+        start_memoir ();
         break;
 
       case 87:
